@@ -1,0 +1,18 @@
+<section class="primary">
+    <div class="mytasks">My Tasks</div>
+    <p>Stay productive and get things done.</p>
+
+    <input
+        class="textbox"
+        type="text"
+        #taskInput
+        placeholder="Enter a task..."
+        (keydown.enter)="takeInput(taskInput)">
+
+    <button type="button" class="addbutton" (click)="takeInput(taskInput)">
+        + Add
+    </button>
+    <br>
+    <app-tasks [fromHomeTitle]="taskTitle"></app-tasks>
+</section>
+    

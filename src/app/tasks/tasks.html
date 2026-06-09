@@ -1,0 +1,15 @@
+<div class="task-list">
+    @for (item of TasksList; track $index) {
+        <div class="task">
+            <button class="check-btn" (click)="toggleCompletion(item)">✓</button>
+
+            <span class="task-title" [class.completed]="item.completed">
+                {{ item.title }}
+            </span>
+
+            <button class="delete-btn" (click)="deleteTask(item)">
+                🗑️
+            </button>
+        </div>
+    }
+</div>

@@ -1,0 +1,63 @@
+.primary {
+    width: 80%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 32px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.mytasks {
+    font-size: 2rem;
+    font-weight: 300;
+    margin-left: 20px;
+    margin-bottom: 8px;
+}
+
+.primary p {
+    color: #666;
+    margin-bottom: 24px;
+}
+
+.input-row {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.textbox {
+    flex: 1;
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    width: 800px;
+    font-size: 1rem;
+    margin: auto 15px;
+}
+
+.textbox:focus {
+    outline: none;
+    border-color: #1976d2;
+}
+
+.addbutton {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 6px;
+    background: #1976d2;
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    width: 100px;
+}
+
+.addbutton:hover {
+    background: #1565c0;
+}
+
+p{
+    margin-left: 20px;
+}
